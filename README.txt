@@ -1,18 +1,35 @@
-Employee Attrition Predictor — Django Version
-Flask project exact గా Django కి convert చేశాం
+# Employee Attrition Predictor — Django Version
 
-Run చేయడానికి:
-  pip install -r requirements.txt
-  python manage.py migrate
-  python manage.py runserver
+This project has been migrated from Flask to Django while maintaining the same functionality and machine learning workflow.
 
-Open: http://127.0.0.1:8000
+To Run:
 
-Flask vs Django — Changed:
-  app.py           → predictor/views.py
-  @app.route('/')  → urls.py లో path()
-  render_template  → render(request, template)
-  jsonify({})      → JsonResponse({})
-  request.get_json → json.loads(request.body)
-  request.files    → request.FILES
-  python app.py    → python manage.py runserver
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+
+
+Open the application in your browser:
+
+http://127.0.0.1:8000
+
+## Flask to Django Migration Changes
+
+* `app.py` → `predictor/views.py`
+* `@app.route('/')` → `path()` in `urls.py`
+* `render_template()` → `render(request, template)`
+* `jsonify({})` → `JsonResponse({})`
+* `request.get_json()` → `json.loads(request.body)`
+* `request.files` → `request.FILES`
+* `python app.py` → `python manage.py runserver`
+
+* Python
+* Django
+* Machine Learning
+* Pandas
+* NumPy
+* Scikit-learn
+* PostgreSQL / SQLite
+* HTML
+* CSS
+* JavaScript
