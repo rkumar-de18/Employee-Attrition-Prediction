@@ -1,0 +1,12 @@
+django>=4.2
+pandas
+numpy
+scikit-learn
+psycopg2-binary>=2.9
+celery>=5.3
+django-celery-beat>=2.5
+django-celery-results>=2.5
+redis>=4.5
+python-dotenv>=1.0
+djangorestframework>=3.14
+dj-database-url>=1.3
